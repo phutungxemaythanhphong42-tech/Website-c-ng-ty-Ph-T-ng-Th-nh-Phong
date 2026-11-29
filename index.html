@@ -59,11 +59,11 @@ nav a.top:hover{color:var(--red);border-bottom-color:var(--red)}
 
 nav li{position:relative}
 .car{display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-3px 0 0 8px}
-.sub{position:absolute;top:100%;left:0;min-width:220px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);box-shadow:0 12px 28px rgba(11,27,74,.16);display:none;z-index:70}
-.sub a{display:block;padding:12px 18px;font-size:14px;font-weight:600;color:var(--navy-deep);border-bottom:1px solid var(--line);white-space:nowrap}
-.sub a:last-child{border-bottom:0}
-.sub a:hover{background:#f3f5fb;color:var(--red)}
-nav li.dd:hover .sub,nav li.dd:focus-within .sub{display:block}
+.ddm{position:absolute;top:100%;left:0;min-width:220px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);box-shadow:0 12px 28px rgba(11,27,74,.16);display:none;z-index:70}
+.ddm a{display:block;padding:12px 18px;font-size:14px;font-weight:600;color:var(--navy-deep);border-bottom:1px solid var(--line);white-space:nowrap}
+.ddm a:last-child{border-bottom:0}
+.ddm a:hover{background:#f3f5fb;color:var(--red)}
+nav li.dd:hover .ddm,nav li.dd:focus-within .ddm{display:block}
 .soc{display:grid;place-items:center;height:42px;padding:0 12px;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.02em}
 .soc.tt{background:#111}.soc.sp{background:#ee4d2d}.soc.zl{background:#0068ff}
 .soc:hover{filter:brightness(1.15)}
@@ -72,8 +72,8 @@ nav a.top{white-space:nowrap}
 @media(max-width:1300px){.soc{display:none}}
 @media(max-width:860px){
   nav li{display:block}
-  .sub{position:static;display:block;border:0;box-shadow:none;min-width:0;padding:0 0 6px 14px}
-  .sub a{padding:9px 0;border-bottom:0;font-weight:500;font-size:14px}
+  .ddm{position:static;display:block;border:0;box-shadow:none;min-width:0;padding:0 0 6px 14px}
+  .ddm a{padding:9px 0;border-bottom:0;font-weight:500;font-size:14px}
   .car{display:none}
 }
 
@@ -369,7 +369,7 @@ dl.spec dd{font-weight:600}
       <ul>
         <li><a class="top" href="#tra-ma">Tra mã theo xe</a></li>
         <li class="dd"><a class="top" href="#san-pham" data-go="all">Sản phẩm<i class="car"></i></a>
-          <div class="sub">
+          <div class="ddm">
             <a href="#san-pham" data-go="all">Tất cả sản phẩm</a>
             <a href="#san-pham" data-go="bugi">Bugi Bosch</a>
             <a href="#san-pham" data-go="curoa">Dây curoa Lucas</a>
@@ -379,18 +379,18 @@ dl.spec dd{font-weight:600}
           </div></li>
         <li><a class="top" href="#live" style="color:var(--red)">TikTok Live</a></li>
         <li class="dd"><a class="top" href="#doi-tac">Đối tác<i class="car"></i></a>
-          <div class="sub">
+          <div class="ddm">
             <a href="#doi-tac">Bosch</a>
             <a href="#doi-tac">Lucas</a>
             <a href="#doi-tac">YBN (YABAN)</a>
           </div></li>
         <li class="dd"><a class="top" href="#gioi-thieu">Giới thiệu<i class="car"></i></a>
-          <div class="sub">
+          <div class="ddm">
             <a href="#gioi-thieu">Về Thành Phong</a>
             <a href="#tuyen-dung">Tuyển dụng</a>
           </div></li>
         <li class="dd"><a class="top" href="#lien-he">Liên hệ<i class="car"></i></a>
-          <div class="sub">
+          <div class="ddm">
             <a href="tel:0909611148">Gọi 0909 611 148</a>
             <a href="https://zalo.me/0909611148" target="_blank" rel="noopener">Nhắn Zalo</a>
             <a href="https://www.tiktok.com/@chm.xe.ng.cch" target="_blank" rel="noopener">TikTok Shop</a>
