@@ -47,7 +47,8 @@ h1,h2,h3{text-wrap:balance;line-height:1.08}
 
 header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px}
-.logo img{height:46px;width:auto}
+.logo{flex:0 0 auto}
+.logo img{height:46px;width:auto;max-width:none}
 nav ul{display:flex;list-style:none;height:74px}
 nav li{display:flex}
 nav a.top{display:flex;align-items:center;padding:0 14px;font-size:13.5px;font-weight:600;text-transform:uppercase;letter-spacing:.05em;border-bottom:3px solid transparent}
@@ -67,21 +68,29 @@ nav li.dd:hover .sub,nav li.dd:focus-within .sub{display:block}
 .soc.tt{background:#111}.soc.sp{background:#ee4d2d}.soc.zl{background:#0068ff}
 .soc:hover{filter:brightness(1.15)}
 nav a.top{white-space:nowrap}
-@media(max-width:1400px){nav a.top{padding:0 8px;font-size:12.5px;letter-spacing:.03em}.soc{padding:0 9px;font-size:12px}.call{padding:12px 14px}.bar{gap:12px}.car{margin-left:5px}}
-@media(max-width:1260px){.soc{display:none}}
+@media(max-width:1520px){nav a.top{padding:0 8px;font-size:12.5px;letter-spacing:.03em}.soc{padding:0 9px;font-size:12px}.call{padding:12px 14px}.bar{gap:12px}.car{margin-left:5px}}
+@media(max-width:1300px){.soc{display:none}}
 @media(max-width:860px){
   nav li{display:block}
   .sub{position:static;display:block;border:0;box-shadow:none;min-width:0;padding:0 0 6px 14px}
   .sub a{padding:9px 0;border-bottom:0;font-weight:500;font-size:14px}
   .car{display:none}
 }
+
+.partners{background:#eef1f8;padding:26px 0 30px;border-bottom:1px solid var(--line)}
+.plabel{display:block;text-align:center;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--navy-deep);margin-bottom:16px}
+.plogos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:880px;margin:0 auto}
+.plogos div{background:#fff;border:1px solid var(--line);height:96px;display:grid;place-items:center;padding:14px}
+.plogos img{max-height:62px;max-width:80%;width:auto;height:auto;object-fit:contain}
+@media(max-width:600px){.plogos{gap:8px}.plogos div{height:72px;padding:8px}.plogos img{max-height:46px}}
 .burger{display:none;background:#fff;border:1px solid var(--line);width:44px;height:44px;font-size:20px}
 
 .hero{background:var(--navy-deep);color:#fff;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;right:-8%;top:-30%;width:62%;height:160%;background:linear-gradient(115deg,transparent 0 44%,rgba(211,32,43,.9) 44% 49%,transparent 49% 53%,rgba(23,58,140,.9) 53% 100%);opacity:.55;pointer-events:none}
-.hero-in{position:relative;display:grid;grid-template-columns:1fr;gap:44px;align-items:center;padding-top:52px;padding-bottom:44px}
+.hero-in{position:relative;display:grid;grid-template-columns:1fr auto;grid-template-areas:"eb eb" "h b" "p b";column-gap:32px;row-gap:0;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero-in .eyebrow{grid-area:eb}.hero-in h1{grid-area:h;margin-bottom:0}.hero-in p{margin-top:14px}.hero-in .btns{grid-area:b;margin:0;flex-direction:column;align-items:stretch;text-align:center}.hero-in p{grid-area:p}
 .hero .eyebrow{color:#ffb9bd}
-.hero h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3.7vw,50px);margin:12px 0 16px;line-height:1.1}
+.hero h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(26px,3.3vw,46px);margin:12px 0 16px;line-height:1.1}
 .hero h1 em{font-style:normal;color:#ff5a63}
 .hero p{color:#cdd6ec;max-width:60ch;font-size:16.5px}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
@@ -327,7 +336,8 @@ dl.spec dd{font-weight:600}
   nav ul{flex-direction:column;height:auto;padding:6px 20px 14px}
   nav a.top{padding:13px 0;border-bottom:1px solid var(--line)}
   .call{padding:11px 12px;font-size:12.5px}
-  .hero-in{grid-template-columns:1fr}
+  .hero-in{grid-template-columns:1fr;grid-template-areas:"eb" "h" "p" "b"}
+  .hero-in .btns{flex-direction:row;margin-top:22px}
   .collage{height:360px}
   .quick,.cgrid,.jobs{grid-template-columns:1fr}
   .about,.contact-in{grid-template-columns:1fr;gap:34px}
@@ -402,49 +412,28 @@ dl.spec dd{font-weight:600}
 <main id="top">
 <section class="hero">
   <div class="wrap hero-in">
-    <div>
-      <span class="eyebrow">Phụ tùng xe máy &amp; tay ga chính hãng</span>
-      <h1>Đúng mã. <em>Giá sỉ.</em> Giao toàn quốc.</h1>
-      <p>Thành Phong phân phối bugi Bosch, dây curoa và lọc gió Lucas, nhông sên dĩa YBN cho cửa hàng, xưởng sửa chữa và khách lẻ. Có tem bảo hành, hỗ trợ đổi trả và tra đúng mã theo dòng xe.</p>
-      <div class="btns">
-        <a class="btn" href="#tra-ma">Tra mã theo xe</a>
-        <a class="btn ghost" href="#lien-he">Nhận báo giá</a>
-      </div>
-      <div class="stats">
-        <div><b>1</b><span>Năm kinh nghiệm</span></div>
-        <div><b id="statCodes">43</b><span>Mã hàng thực tế</span></div>
-        <div><b id="statVisits" title="Số lượt truy cập trang web">—</b><span>Lượt truy cập</span></div>
-      </div>
+    <span class="eyebrow">Phụ tùng xe máy &amp; tay ga chính hãng</span>
+    <h1>Đúng mã. <em>Giá sỉ.</em> Giao toàn quốc.</h1>
+    <div class="btns">
+      <a class="btn" href="#tra-ma">Tra mã theo xe</a>
+      <a class="btn ghost" href="#lien-he">Nhận báo giá</a>
+    </div>
+    <p>Thành Phong phân phối bugi Bosch, dây curoa và lọc gió Lucas, nhông sên dĩa YBN cho cửa hàng, xưởng sửa chữa và khách lẻ. Có tem bảo hành, hỗ trợ đổi trả và tra đúng mã theo dòng xe.</p>
+  </div>
+</section>
+
+
+<section class="partners" id="doi-tac">
+  <div class="wrap">
+    <span class="plabel">Đối tác được ủy quyền phân phối</span>
+    <div class="plogos">
+      <div><img data-im="brand/bosch.png" alt="Logo Bosch"></div>
+      <div><img data-im="brand/lucas.png" alt="Logo Lucas"></div>
+      <div><img data-im="brand/ybn.png" alt="Logo YBN Yaban Chain"></div>
     </div>
   </div>
 </section>
 
-<section class="certs strip" id="doi-tac">
-  <div class="wrap">
-    <div class="sec-head"><div><span class="eyebrow">Đối tác</span><h2>Được ủy quyền phân phối</h2></div></div>
-    <div class="cgrid">
-      <div class="cert">
-        <div class="lg"><img data-im="brand/bosch.png" alt="Logo Bosch"></div>
-        <h3>Bosch</h3>
-        <p>Được Công ty TNHH Hợp Thành Autoparts chứng nhận là đơn vị phân phối chính thức các sản phẩm phụ tùng của Bosch tại Việt Nam.</p>
-        <span class="until">Hiệu lực đến 31/12/2027</span>
-      </div>
-      <div class="cert">
-        <div class="lg"><img data-im="brand/lucas.png" alt="Logo Lucas"></div>
-        <h3>Lucas</h3>
-        <p>Đơn vị phân phối và bán lại được ủy quyền cấp 2 các sản phẩm phụ tùng xe máy thương hiệu LUCAS tại Việt Nam, theo ủy quyền của Guangzhou Zhicheng Import and Export Co., Ltd.</p>
-        <span class="until">Hiệu lực đến 31/12/2027</span>
-      </div>
-      <div class="cert">
-        <div class="lg"><img data-im="brand/ybn.png" alt="Logo YBN Yaban Chain"></div>
-        <h3>YBN (YABAN)</h3>
-        <p>Đơn vị phân phối và bán lại được ủy quyền cấp 1 các sản phẩm phụ tùng xe máy thương hiệu YABAN tại Việt Nam, ủy quyền trực tiếp từ Công ty TNHH Yaban Chain Industrial Việt Nam.</p>
-        <span class="until">Hiệu lực đến 31/12/2028</span>
-      </div>
-    </div>
-    <p class="compatline"><b>Phù hợp các dòng xe:</b> Honda, Yamaha, Suzuki, SYM, Piaggio. Tra mã theo từng dòng xe ở mục <a href="#tra-ma" style="text-decoration:underline">Tra mã theo xe</a>.</p>
-  </div>
-</section>
 
 <section class="finder" id="tra-ma">
   <div class="wrap finder-in">
@@ -876,27 +865,6 @@ nav.addEventListener("click", e => { if (e.target.closest("a")) nav.classList.re
   } else {
     box.innerHTML = '<div class="mapfall"><b>' + esc(ADDRESS) + '</b><span>Bản đồ nhúng hiện khi trang chạy trên website chính thức.</span><div class="btns" style="margin:0"><a class="btn navy" href="' + open + '" target="_blank" rel="noopener">Mở Google Maps</a><a class="btn line" href="' + dir + '" target="_blank" rel="noopener">Chỉ đường</a></div></div>';
   }
-})();
-
-/* ---- Số liệu ---- */
-$("#statCodes").textContent = DATA.bugi.length + DATA.curoa.length + DATA.loc.length + DATA.nhong.length + DATA.coi.length;
-
-/* Lượt truy cập: đếm 1 lần cho mỗi phiên trình duyệt qua dịch vụ counterapi.dev.
-   Chỉ chạy được khi trang nằm trên website chính thức; trong bản xem trước sẽ hiện dấu gạch. */
-(function () {
-  const el = $("#statVisits");
-  const base = "https://api.counterapi.dev/v1/phutungthanhphong/visits";
-  let counted = false;
-  try { counted = sessionStorage.getItem("tp_visit") === "1"; } catch (e) {}
-  fetch(counted ? base : base + "/up")
-    .then(r => r.json())
-    .then(j => {
-      if (typeof j.count === "number") {
-        el.textContent = j.count.toLocaleString("vi-VN");
-        try { sessionStorage.setItem("tp_visit", "1"); } catch (e) {}
-      }
-    })
-    .catch(() => {});
 })();
 
 /* ---- Quote form (chưa gửi thư, tạo nội dung để gọi hoặc email) ---- */
