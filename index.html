@@ -127,17 +127,18 @@ nav a.top{white-space:nowrap}
 
 .live{background:var(--navy-deep);color:#fff;position:relative;overflow:hidden}
 .live::before{content:"";position:absolute;left:-10%;top:-40%;width:50%;height:180%;background:linear-gradient(105deg,transparent 0 60%,rgba(211,32,43,.85) 60% 66%,transparent 66%);opacity:.5;pointer-events:none}
-.live-in{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding-top:34px;padding-bottom:34px}
+.live-in{position:relative;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;padding-top:34px;padding-bottom:34px}
 .live .eyebrow{color:#ffb9bd}
-.live h2{font-family:var(--display);font-size:clamp(38px,5vw,62px);font-weight:800;text-transform:uppercase;margin:8px 0 14px}
+.live h2{font-family:var(--display);font-size:clamp(30px,3.6vw,46px);font-weight:800;text-transform:uppercase;margin:6px 0 10px;line-height:1.05}
 .live p{color:#cdd6ec;max-width:50ch}
+.live-r .slots{margin:0 0 16px}
 .slots{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 24px}
-.slots div{background:#fff;color:var(--navy-deep);padding:14px 22px;min-width:170px;border-left:5px solid var(--red)}
+.slots div{background:#fff;color:var(--navy-deep);padding:10px 18px;min-width:160px;border-left:5px solid var(--red)}
 .slots b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.slots span{font-family:var(--display);font-size:34px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.slots span{font-family:var(--display);font-size:30px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
 .ttbtn{display:inline-flex;align-items:center;gap:10px}
 .ttbtn svg{width:20px;height:20px;fill:currentColor}
-.handle{margin-top:14px;font-size:14px;color:#a9b7de}
+.handle{margin-top:12px;font-size:14px;color:#a9b7de}
 .livecard{position:relative;background:#06112f;border:1px solid rgba(255,255,255,.14);padding:14px}
 .livecard img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .livecard .pill{position:absolute;top:26px;left:26px;background:var(--red);color:#fff;font-weight:700;font-size:12px;letter-spacing:.14em;padding:6px 12px;display:flex;align-items:center;gap:8px}
@@ -463,6 +464,8 @@ dl.spec dd{font-weight:600}
       <span class="eyebrow">TikTok Live</span>
       <h2>Xem live, nhận khuyến mãi</h2>
       <p>Thành Phong livestream giới thiệu sản phẩm trên TikTok từ thứ 2 đến thứ 7. Có nhiều chương trình khuyến mãi dành cho người xem live.</p>
+    </div>
+    <div class="live-r">
       <div class="slots">
         <div><b>Sáng · Thứ 2 – Thứ 7</b><span>9:00 – 11:00</span></div>
         <div><b>Chiều · Thứ 2 – Thứ 7</b><span>14:00 – 16:00</span></div>
@@ -470,13 +473,9 @@ dl.spec dd{font-weight:600}
       <a class="btn ttbtn" href="https://www.tiktok.com/@chm.xe.ng.cch" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.3 2.3 1.7 4 4 4.2v3.1c-1.5 0-2.9-.4-4-1.2v6.2c0 3.4-2.6 5.7-5.7 5.7S5.2 18.7 5.2 15.5s2.8-5.9 6.3-5.6v3.2c-1.7-.4-3 .8-3 2.4 0 1.4 1.1 2.5 2.5 2.5s2.6-1 2.6-2.6V3z"/></svg>Xem live trên TikTok</a>
       <p class="handle">Kênh TikTok: <b style="color:#fff">Phụ Tùng Xe Máy Thành Phong 1</b> (@chm.xe.ng.cch)</p>
     </div>
-    <div class="livecard">
-      <img data-im="p/bugi-a6tc-2.jpg" alt="Sản phẩm bugi Bosch giới thiệu trên TikTok Live">
-      <span class="pill"><i></i>LIVE TIKTOK</span>
-      <div class="cap"><b>Phụ tùng chính hãng, giá sỉ.</b> Vào xem live để nhận ưu đãi và được tư vấn đúng mã.</div>
-    </div>
   </div>
 </section>
+
 
 <section class="sec" id="san-pham">
   <div class="wrap">
