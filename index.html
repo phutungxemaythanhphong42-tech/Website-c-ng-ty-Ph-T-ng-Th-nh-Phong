@@ -64,6 +64,13 @@ nav li{position:relative}
 .ddm a:last-child{border-bottom:0}
 .ddm a:hover{background:#f3f5fb;color:var(--red)}
 nav li.dd:hover .ddm,nav li.dd:focus-within .ddm{display:block}
+
+.ddm .g{position:relative}
+.ddm .gt{display:flex;justify-content:space-between;align-items:center}
+.ar{display:inline-block;width:6px;height:6px;border-right:2px solid currentColor;border-top:2px solid currentColor;transform:rotate(45deg);margin-left:14px}
+.ddm .fly{position:absolute;left:100%;top:-3px;min-width:180px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--red);box-shadow:0 12px 28px rgba(11,27,74,.16);display:none}
+.ddm .g:hover>.fly,.ddm .g:focus-within>.fly{display:block}
+.ddm .g:hover>.gt{background:#f3f5fb;color:var(--red)}
 .soc{display:grid;place-items:center;height:42px;padding:0 12px;color:#fff;font-size:12.5px;font-weight:700;letter-spacing:.02em}
 .soc.tt{background:#111}.soc.sp{background:#ee4d2d}.soc.zl{background:#0068ff}
 .soc:hover{filter:brightness(1.15)}
@@ -74,7 +81,9 @@ nav a.top{white-space:nowrap}
   nav li{display:block}
   .ddm{position:static;display:block;border:0;box-shadow:none;min-width:0;padding:0 0 6px 14px}
   .ddm a{padding:9px 0;border-bottom:0;font-weight:500;font-size:14px}
-  .car{display:none}
+  .car,.ar{display:none}
+  .ddm .fly{position:static;display:block;border:0;box-shadow:none;min-width:0;padding-left:14px}
+  .ddm .gt{font-weight:700}
 }
 
 .partners{background:#eef1f8;padding:26px 0 30px;border-bottom:1px solid var(--line)}
@@ -372,11 +381,12 @@ dl.spec dd{font-weight:600}
         <li class="dd"><a class="top" href="#san-pham" data-go="all">Sản phẩm<i class="car"></i></a>
           <div class="ddm">
             <a href="#san-pham" data-go="all">Tất cả sản phẩm</a>
-            <a href="#san-pham" data-go="bugi">Bugi Bosch</a>
-            <a href="#san-pham" data-go="curoa">Dây curoa Lucas</a>
-            <a href="#san-pham" data-go="loc">Lọc gió Lucas</a>
-            <a href="#san-pham" data-go="nhong">Nhông sên dĩa YBN</a>
-            <a href="#san-pham" data-go="coi">Còi Bosch</a>
+            <div class="g"><a class="gt" href="#san-pham" data-go="all">Bosch<i class="ar"></i></a>
+              <div class="fly"><a href="#san-pham" data-go="bugi">Bugi</a><a href="#san-pham" data-go="coi">Còi</a></div></div>
+            <div class="g"><a class="gt" href="#san-pham" data-go="all">Lucas<i class="ar"></i></a>
+              <div class="fly"><a href="#san-pham" data-go="curoa">Dây curoa</a><a href="#san-pham" data-go="loc">Lọc gió</a></div></div>
+            <div class="g"><a class="gt" href="#san-pham" data-go="nhong">YBN<i class="ar"></i></a>
+              <div class="fly"><a href="#san-pham" data-go="nhong">Nhông sên dĩa</a></div></div>
           </div></li>
         <li><a class="top" href="#live" style="color:var(--red)">TikTok Live</a></li>
         <li class="dd"><a class="top" href="#doi-tac">Đối tác<i class="car"></i></a>
