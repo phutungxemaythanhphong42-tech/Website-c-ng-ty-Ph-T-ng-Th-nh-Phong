@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phutungxemaythanhphong.vn/sitemap.xml
